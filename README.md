@@ -1,17 +1,19 @@
-<div align="center">
+# Mike-Cherman-Puma
 
-# Mike Cherman Puma
+Mike Cherman Puma
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html&logoColor=white)
 
-</div>
+## About
+
+📦 **Project** built with HTML / CSS / JS.
+
+<!-- 
+  Add a demo GIF here:
+  ![Demo](demo.gif)
+-->
+
 
 ---
 
-## Quick Start
-
-```bash
-git clone https://github.com/stussysenik/Mike-Cherman-Puma.git
-cd Mike-Cherman-Puma
-```
+*Built by [@stussysenik](https://github.com/stussysenik)*
